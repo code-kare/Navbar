@@ -1,0 +1,38 @@
+@import "tailwindcss";
+
+@font-face {
+  font-family: "Shabnam";
+  src: url("./assets/fonts/Shabnam/shabnam/Shabnam.ttf");
+}
+
+@theme{
+  /* Colors */
+  --color-primaryBlue: #115ad1;
+  --color-secondaryBlue: #0d47a1;
+  --color-primaryGray: #f0f4f8;
+  --color-secondaryGray: #6b7280;
+
+  /* Fonts */
+  --font-primary: "Shabnam";
+  --font-secondary: "Montserrat";
+}
+
+@layer components{
+  .dir-r{
+    direction: rtl;
+  }
+}
+
+.nav-menu{
+  transition: top 0.4s, opacity 0.3s;
+}
+
+.nav-menu::-webkit-scrollbar{
+  width: 0.5rem;
+
+}
+
+.nav-menu::-webkit-scrollbar-thumb {
+  background-color: hsl(220, 12%, 70%);
+  border-radius: .5rem;
+}
